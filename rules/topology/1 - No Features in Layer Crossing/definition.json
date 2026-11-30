@@ -5,10 +5,10 @@
   "is_contiguous": false,
   "layers": [
     {
-      "id": "a21c10f22cd14f9c8c3c6c7709b36df5",
+      "id": "Electoral_Boundaries_931",
       "source": "webmap",
       "subtype_code": null,
-      "title": "Land Use",
+      "title": "Electoral Boundaries - Wards",
       "type": "layer"
     }
   ],

@@ -1,17 +1,50 @@
 {
-  "panel_order": [],
+  "panel_order": [
+    {
+      "name": "Statistics",
+      "panel_id": "b2fd2619-14ed-ee71-49d2-8d7ad3f0bb49",
+      "panel_type": "custom"
+    },
+    {
+      "name": "Editing Window",
+      "panel_id": "56826aad-095f-aca5-9e6a-aeadd71a891b",
+      "panel_type": "custom"
+    },
+    {
+      "panel_id": "attributes",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "selection",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "layers",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "reltables",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "network",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "networkissues",
+      "panel_type": "builtin"
+    },
+    {
+      "panel_id": "subnetwork",
+      "panel_type": "builtin"
+    }
+  ],
   "remove_ui_components": [
-    "panel.basemaps",
-    "panel.plans",
-    "panel.layers",
+    "command.choosefeature",
     "panel.find",
-    "command.lasso-select",
-    "command.selectmode-append",
-    "command.selectmode-unselect",
-    "command.selectmode-new",
     "panel.messages",
-    "panel-versioning",
-    "command.choose",
-    "command.new"
+    "panel.stencils",
+    "panel.basemaps",
+    "panel.plans"
   ]
 }

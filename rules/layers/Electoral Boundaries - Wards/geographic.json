@@ -1,0 +1,10 @@
+{
+  "allow_holes": false,
+  "allow_multi_part": false,
+  "allow_self_intersect": true,
+  "allow_self_overlap": true,
+  "allow_self_touch": true,
+  "smallest_part": 0.025,
+  "use_subtype_topology": false,
+  "zalignment": "anyz"
+}

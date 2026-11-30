@@ -1,0 +1,10 @@
+{
+  "availableoffline": true,
+  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 512 512\"><path transform=\"scale(1,-1) translate(0,-512)\" d=\"M192 320v-128h128v128h-128zM149 149v214h214v-214h-214zM320 405v43h43v-43h-43zM320 64v43h43v-43h-43zM405 149v43h43v-43h-43zM405 320v43h43v-43h-43zM405 64v43h43c0 -23 -20 -43 -43 -43zM405 235v42h43v-42h-43zM235 64v43h42v-43h-42zM192 448v-43h-43v43h43z M64 149v43h43v-43h-43zM107 64c-23 0 -43 20 -43 43h43v-43zM405 448c23 0 43 -20 43 -43h-43v43zM277 448v-43h-42v43h42zM64 320v43h43v-43h-43zM149 64v43h43v-43h-43zM64 235v42h43v-42h-43zM64 405c0 23 20 43 43 43v-43h-43z\" /></svg>",
+  "id": "b2fd2619-14ed-ee71-49d2-8d7ad3f0bb49",
+  "includesplitviewcontrols": false,
+  "layout": "",
+  "showinprofile": false,
+  "style": "left",
+  "title": "Statistics"
+}

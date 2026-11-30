@@ -1,4 +1,4 @@
 {
-  "allow_user_create_stencils": true,
-  "basic_stencils": true
+  "allow_user_create_stencils": false,
+  "basic_stencils": false
 }

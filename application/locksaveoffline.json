@@ -6,5 +6,5 @@
   "offline": false,
   "only_edit_in_checkedout_areas": false,
   "pointLockingZoneSize": 30,
-  "saving": "continuous"
+  "saving": "never"
 }

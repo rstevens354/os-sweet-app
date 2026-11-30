@@ -1,0 +1,19 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {},
+    "description": "",
+    "execution": "",
+    "icon": "",
+    "style": "",
+    "tablefields": null
+  },
+  "id": "d9b1c980-baa6-a7c4-6630-139c96b96b38",
+  "nodata": {
+    "display": "hidepanel",
+    "message": ""
+  },
+  "title": "Voters per councillor",
+  "type": "iframewindow",
+  "watchLayers": []
+}

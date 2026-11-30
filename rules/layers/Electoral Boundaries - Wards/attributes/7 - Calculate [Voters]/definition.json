@@ -1,0 +1,7 @@
+{
+  "field": "Voters",
+  "name": "Calculate [Voters]",
+  "resetToDefault": false,
+  "subtypeCode": null,
+  "type": "fieldexpression"
+}

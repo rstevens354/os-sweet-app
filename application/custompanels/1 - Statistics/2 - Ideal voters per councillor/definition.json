@@ -1,0 +1,19 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {},
+    "description": "",
+    "execution": "",
+    "icon": "",
+    "style": "",
+    "tablefields": null
+  },
+  "id": "a8922a01-d99f-036e-a4ef-8a762721bb43",
+  "nodata": {
+    "display": "displaymessage",
+    "message": "No Data"
+  },
+  "title": "Ideal voters per councillor",
+  "type": "iframewindow",
+  "watchLayers": []
+}

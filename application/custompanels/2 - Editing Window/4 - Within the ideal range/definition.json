@@ -1,0 +1,19 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {},
+    "description": "",
+    "execution": "",
+    "icon": "",
+    "style": "",
+    "tablefields": null
+  },
+  "id": "e430d28e-3e96-6e81-6e7d-e9b9773da437",
+  "nodata": {
+    "display": "hidepanel",
+    "message": ""
+  },
+  "title": "Within the ideal range?",
+  "type": "iframewindow",
+  "watchLayers": []
+}

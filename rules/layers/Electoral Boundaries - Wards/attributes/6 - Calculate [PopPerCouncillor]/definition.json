@@ -1,0 +1,7 @@
+{
+  "field": "PopPerCouncillor",
+  "name": "Calculate [PopPerCouncillor]",
+  "resetToDefault": false,
+  "subtypeCode": null,
+  "type": "fieldexpression"
+}

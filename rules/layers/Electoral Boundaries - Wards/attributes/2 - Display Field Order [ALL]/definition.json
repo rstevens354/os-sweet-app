@@ -1,0 +1,17 @@
+{
+  "field": "[ALL]",
+  "field_order": [
+    "OBJECTID",
+    "GlobalID",
+    "NAME",
+    "NumCouncillors",
+    "PopPerCouncillor",
+    "Voters",
+    "Shape__Area",
+    "Shape__Length"
+  ],
+  "name": "Display Field Order [ALL]",
+  "resetToDefault": false,
+  "subtypeCode": null,
+  "type": "fieldorder"
+}

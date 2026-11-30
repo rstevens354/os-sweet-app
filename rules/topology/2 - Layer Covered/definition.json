@@ -1,0 +1,29 @@
+{
+  "constraint_layers": [
+    {
+      "id": "Electoral_Boundaries_4317",
+      "source": "webmap",
+      "title": "Electoral Boundaries - Borough",
+      "type": "layer"
+    }
+  ],
+  "crosses_allowed": "yes",
+  "fill_empty": "{\"layer\":\"Electoral_Boundaries_931\",\"name\":\"Wards\"}",
+  "ignoreInheritance": [],
+  "is_contiguous": true,
+  "layers": [
+    {
+      "id": "Electoral_Boundaries_931",
+      "source": "webmap",
+      "subtype_code": null,
+      "title": "Electoral Boundaries - Wards",
+      "type": "layer"
+    }
+  ],
+  "name": "Layer Covered",
+  "overlaps_allowed": "no",
+  "purpose": "",
+  "related": "no",
+  "subtype_constraint_layers": [],
+  "touches_allowed": "yes"
+}

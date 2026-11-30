@@ -1,0 +1,32 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {
+      "inputs": {
+        "color_scheme": "",
+        "datasets": [
+          {
+            "data": "percouncillor",
+            "fill_color": "rgba(151,187,205,0.5)",
+            "label": "Voter count",
+            "stroke_color": "rgba(151,187,205,0.8)"
+          }
+        ],
+        "label": "NAME"
+      }
+    },
+    "description": "",
+    "execution": "",
+    "icon": "",
+    "style": "",
+    "tablefields": null
+  },
+  "id": "a4fe7f03-d468-f42b-6e9c-d3a6c83ce9f3",
+  "nodata": {
+    "display": "displaymessage",
+    "message": "No Data"
+  },
+  "title": "Voters per councillor",
+  "type": "bar",
+  "watchLayers": []
+}

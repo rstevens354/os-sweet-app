@@ -1,0 +1,35 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {
+      "inputs": {
+        "display_highlight": "yes",
+        "number_of_rows": 10,
+        "remember_page": "yes",
+        "support_pan": "no"
+      }
+    },
+    "description": "",
+    "execution": "",
+    "icon": "",
+    "style": "",
+    "tablefields": [
+      {
+        "field": "NAME",
+        "name": "Name"
+      },
+      {
+        "field": "PopPerCouncillor",
+        "name": "Population"
+      }
+    ]
+  },
+  "id": "df683f4d-e023-106c-c4c7-7df381eac99d",
+  "nodata": {
+    "display": "displaymessage",
+    "message": "No Data"
+  },
+  "title": "Wards 10% outside of ideal",
+  "type": "table",
+  "watchLayers": []
+}

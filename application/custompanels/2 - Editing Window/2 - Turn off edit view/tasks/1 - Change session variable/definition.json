@@ -1,0 +1,5 @@
+{
+  "name": "Change session variable",
+  "session_variable": "councilStatus",
+  "type": "set-session-variable"
+}

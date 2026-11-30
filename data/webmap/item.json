@@ -10,36 +10,36 @@
   "categories": [],
   "classification": null,
   "commentsEnabled": true,
-  "created": 1783070022000,
-  "culture": "en-us",
+  "created": 1795082400000,
+  "culture": "en-gb",
   "description": null,
   "documentation": null,
   "extent": [
     [
-      -0.6355,
-      51.7708
+      -0.4335,
+      51.4924
     ],
     [
-      -0.6237,
-      51.7763
+      -0.2311,
+      51.5578
     ]
   ],
   "groupDesignations": null,
   "guid": null,
-  "id": "73ac23887ed14b75b8aca3c377654261",
+  "id": "ae1591690b5f4d11a391586a769364e7",
   "industries": [],
   "isOrgItem": true,
   "itemControl": "admin",
   "languages": [],
   "largeThumbnail": null,
-  "lastViewed": 1793221200000,
+  "lastViewed": 1796065200000,
   "licenseInfo": null,
   "listed": false,
-  "modified": 1783070024000,
+  "modified": 1795082401000,
   "name": null,
   "numComments": 0,
   "numRatings": 0,
-  "numViews": 251,
+  "numViews": 114,
   "orgId": "iKsbAcqgVYmhKSqt",
   "owner": "rstevens@esriuk.com_EsriUK",
   "ownerFolder": null,
@@ -47,17 +47,18 @@
   "properties": null,
   "protected": false,
   "proxyFilter": null,
-  "scoreCompleteness": 16,
+  "scoreCompleteness": 25,
   "screenshots": [],
-  "size": 24909,
+  "size": 2332,
   "snippet": null,
   "spatialReference": null,
   "subInfo": 0,
   "tags": [
+    "bbv",
     "Webmap"
   ],
   "thumbnail": null,
-  "title": "blah  Map",
+  "title": "bbv  Map",
   "type": "Web Map",
   "typeKeywords": [
     "ArcGIS Online",

@@ -1,0 +1,19 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {},
+    "description": "",
+    "execution": "oncommand",
+    "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 512 512\"><path transform=\"scale(1,-1) translate(0,-512)\" d=\"M442 362l-39 -39l-80 80l39 39c8 8 22 8 30 0l50 -50c8 -8 8 -22 0 -30zM64 144l236 236l80 -80l-236 -236h-80v80z\" /></svg>",
+    "style": "button",
+    "tablefields": null
+  },
+  "id": "15ce83cc-eeb8-754a-8376-c84463bd0a3f",
+  "nodata": {
+    "display": "displaymessage",
+    "message": "No Data"
+  },
+  "title": "Turn on edit view",
+  "type": "button",
+  "watchLayers": []
+}

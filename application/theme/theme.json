@@ -1,8 +1,12 @@
 {
   "additional_themes": "",
-  "can_change_fontsize": true,
+  "can_change_fontsize": false,
   "can_change_language": true,
   "can_change_theme": true,
-  "startup_theme": "light",
+  "external_theme": {
+    "item_id": "904c94729bcb47d89050cced85aa675b",
+    "type": "sweettheme"
+  },
+  "startup_theme": "external",
   "use_builtin_themes": true
 }

@@ -1,0 +1,66 @@
+{
+  "availableoffline": true,
+  "definition": {
+    "chart": {
+      "inputs": {
+        "label": "",
+        "message_style": "",
+        "renderer": {
+          "renderer": {
+            "description": "",
+            "label": "",
+            "rotationExpression": "",
+            "rotationType": "",
+            "symbol": {
+              "color": [
+                255,
+                59,
+                59,
+                127.5
+              ],
+              "outline": {
+                "color": [
+                  16,
+                  16,
+                  16,
+                  25.5
+                ],
+                "style": "esriSLSSolid",
+                "width": 1
+              },
+              "style": "esriSFSSolid",
+              "type": "esriSFS"
+            },
+            "type": "simple"
+          },
+          "selectedtype": "blue_small_dot",
+          "templates": null,
+          "type": "esriGeometryPoint",
+          "typeIdField": "",
+          "types": null
+        }
+      },
+      "type_of_chart": ""
+    },
+    "description": "",
+    "execution": "oncommand",
+    "icon": "",
+    "style": "",
+    "tablefields": null
+  },
+  "id": "a0483353-94c7-84d3-0eee-3543f6f89f2f",
+  "nodata": {
+    "display": "hidepanel",
+    "message": ""
+  },
+  "title": "Council Feedback field that need to be edited",
+  "type": "layer",
+  "watchLayers": [
+    {
+      "id": "Electoral_Boundaries_931",
+      "source": "webmap",
+      "title": "Electoral Boundaries - Wards",
+      "type": "layer"
+    }
+  ]
+}

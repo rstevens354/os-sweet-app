@@ -1,0 +1,9 @@
+{
+  "default": "false",
+  "label": "Council Status",
+  "mandatory": false,
+  "name": "councilStatus",
+  "only_on_startup": true,
+  "set_on_startup": false,
+  "variable_type": "string"
+}

@@ -2,8 +2,8 @@
   "display": "panel",
   "ensure-mandatory-fields-in-templates": false,
   "flattened": false,
-  "pinned": true,
-  "recent": true,
-  "search": true,
+  "pinned": false,
+  "recent": false,
+  "search": false,
   "templates": null
 }

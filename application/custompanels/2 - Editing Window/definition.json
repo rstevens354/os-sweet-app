@@ -1,0 +1,10 @@
+{
+  "availableoffline": true,
+  "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 512 512\"><path transform=\"scale(1,-1) translate(0,-512)\" d=\"M0 85h512v-85h-512v85zM442 426l-42 -42l-80 80l42 42c8 8 22 8 30 0l50 -50c8 -8 8 -22 0 -30zM379 363l-214 -214h-80v80l214 214z\" /></svg>",
+  "id": "56826aad-095f-aca5-9e6a-aeadd71a891b",
+  "includesplitviewcontrols": false,
+  "layout": "",
+  "showinprofile": false,
+  "style": "left",
+  "title": "Editing Window"
+}

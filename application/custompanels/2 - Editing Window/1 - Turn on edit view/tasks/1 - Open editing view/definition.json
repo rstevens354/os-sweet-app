@@ -1,0 +1,5 @@
+{
+  "name": "Open editing view",
+  "session_variable": "councilStatus",
+  "type": "set-session-variable"
+}
