@@ -1,0 +1,51 @@
+image: node:16
+
+pipelines:
+  default:
+    - parallel:
+        - step:
+            name: Build and Test
+            caches:
+              - node
+            script:
+              - npm install
+              - npm test
+        - step:
+            name: Code linting
+            script:
+              - npm install eslint
+              - npx eslint .
+            caches:
+              - node
+  branches:
+    master:
+      - parallel:
+          - step:
+              name: Build and Test
+              caches:
+                - node
+              script:
+                - npm install
+                - npm test
+                - apt update && apt install zip
+                - zip -r app.zip . -x '*.git*' 'pipeline.yml'
+              artifacts:
+                - "*.zip"
+          - step:
+              name: Security Scan
+              script:
+                - <your-security-scan-command>
+      - step:
+          name: Deploy to Production
+          trigger: manual
+          deployment: Production
+          env:
+            WEBMAP_ITEM_ID: "666169bdc32e4525aa9ade75fc47cf20"
+            SOURCE_RE_WFL1_ITEM_ID: "e60f9f79b8184678b2bc1ea5752a80a1"
+            SOURCE_RE_WFL1_URL: "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/re_WFL1/FeatureServer"
+            SOURCE_RE_WFL1_LAYER_0_ID: "0"
+            SOURCE_RE_WFL1_LAYER_0_URL: "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/re_WFL1/FeatureServer/0"
+            SOURCE_RE_WFL1_LAYER_1_ID: "1"
+            SOURCE_RE_WFL1_LAYER_1_URL: "https://services1.arcgis.com/iKsbAcqgVYmhKSqt/arcgis/rest/services/re_WFL1/FeatureServer/1"
+          script:
+            - <your-deployment-command>
